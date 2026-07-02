@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFusion - Hệ Thống Tuyển Dụng AI Thông Minh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+        
+        :root {
+            --primary: 215 59 8;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #3b1206 0%, #7c1f06 48%, #d73b08 100%);
+        }
+        
+        .feature-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .nav-link {
+            transition: all 0.2s;
+        }
+        
+        .nav-link:hover {
+            color: #d73b08;
+        }
+        
+        .section-header {
+            position: relative;
+        }
+        
+        .section-header::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: #d73b08;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body class="font-sans bg-orange-50 text-stone-950">
+    <!-- NAV -->
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-[#d73b08] rounded-2xl flex items-center justify-center text-white font-bold text-2xl">J</div>
+                <div>
+                    <span class="text-2xl font-bold tracking-tight">JobFusion</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#features" class="nav-link">Tính năng</a>
+                <a href="#how" class="nav-link">Cách hoạt động</a>
+                <a href="#benefits" class="nav-link">Lợi ích</a>
+                <a href="#roles" class="nav-link">Đối tượng</a>
+                <a href="#pricing" class="nav-link">Giá cả</a>
+            </div>
+            
+            <div class="flex items-center gap-4">
+                <a href="#" class="text-sm font-medium px-5 py-2 rounded-full hover:bg-orange-50 transition-colors">Đăng nhập</a>
+                <a href="#" onclick="document.getElementById('cta-modal').classList.remove('hidden')" 
+                   class="bg-[#d73b08] hover:bg-[#b83206] text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all">
+                    Dùng thử miễn phí
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-sm mb-6">
+                    <span class="relative flex h-3 w-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-300 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-[#d73b08]"></span>
+                    </span>
+                    AI Tuyển dụng thế hệ mới
+                </div>
+                
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight tracking-tighter mb-6">
+                    Tuyển dụng thông minh<br>nhờ <span class="text-orange-200">Trí tuệ Nhân tạo</span>
+                </h1>
+                
+                <p class="text-xl text-orange-100/90 mb-10 max-w-lg">
+                    Tự động hóa toàn bộ phễu tuyển dụng: Soạn JD, phân tích CV, chấm điểm AI, phỏng vấn sơ bộ bằng Chatbot và báo cáo chiến lược.
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <button onclick="document.getElementById('cta-modal').classList.remove('hidden')" 
+                            class="bg-white text-[#7c1f06] hover:bg-orange-50 px-8 py-4 rounded-2xl font-semibold text-lg flex items-center gap-3">
+                        Bắt đầu miễn phí
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button onclick="window.location.href='#demo'" 
+                            class="border border-white/60 hover:bg-white/10 px-8 py-4 rounded-2xl font-semibold text-lg flex items-center gap-3">
+                        <i class="fas fa-play"></i>
+                        Xem video demo
+                    </button>
+                </div>
+                
+                <div class="mt-12 flex items-center gap-8 text-sm">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check text-orange-200"></i>
+                        <span>Không cần thẻ tín dụng</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check text-orange-200"></i>
+                        <span>14 ngày thử nghiệm</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-2 shadow-2xl">
+                    <img src="https://picsum.photos/id/1015/800/520" alt="JobFusion Dashboard" 
+                         class="rounded-2xl shadow-inner w-full">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white text-slate-900 rounded-2xl p-6 shadow-xl max-w-[240px]">
+                    <div class="text-[#d73b08] font-semibold mb-1">98% chính xác</div>
+                    <div class="text-2xl font-bold">CV được phân tích</div>
+                    <div class="text-sm text-slate-500 mt-4">Hàng ngàn hồ sơ được xử lý mỗi tháng</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- TRUST BAR -->
+    <div class="bg-white py-6 border-b">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-6 opacity-70">
+                <div class="text-xl font-semibold">Google</div>
+                <div class="text-2xl font-bold text-[#d73b08]">Microsoft</div>
+                <div class="text-xl font-semibold">Viettel</div>
+                <div class="text-2xl font-bold">FPT</div>
+                <div class="text-xl font-semibold">Techcombank</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FEATURES -->
+    <section id="features" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-[#d73b08] font-semibold tracking-widest">TÍNH NĂNG NỔI BẬT</span>
+                <h2 class="text-4xl font-bold mt-3 section-header">Giải pháp tuyển dụng toàn diện với AI</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white border border-slate-200 rounded-3xl p-8">
+                    <div class="w-14 h-14 bg-orange-100 text-[#d73b08] rounded-2xl flex items-center justify-center text-3xl mb-6">
+                        📝
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">AI JD Generator</h3>
+                    <p class="text-slate-600">Nhập từ khóa → AI tự động soạn thảo Job Description chuyên nghiệp kèm bộ tiêu chí chấm điểm tự động.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white border border-slate-200 rounded-3xl p-8">
+                    <div class="w-14 h-14 bg-amber-100 text-amber-700 rounded-2xl flex items-center justify-center text-3xl mb-6">
+                        📄
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">CV Parsing & Matching</h3>
+                    <p class="text-slate-600">Trích xuất thông tin CV (PDF/Word) thành JSON, chấm điểm phù hợp với JD và gợi ý cải thiện.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white border border-slate-200 rounded-3xl p-8">
+                    <div class="w-14 h-14 bg-red-100 text-red-700 rounded-2xl flex items-center justify-center text-3xl mb-6">
+                        💬
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">AI Interview Chatbot</h3>
+                    <p class="text-slate-600">Chatbot phỏng vấn sơ bộ thông minh, thu thập thêm thông tin và làm giàu hồ sơ ứng viên.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white border border-slate-200 rounded-3xl p-8">
+                    <div class="w-14 h-14 bg-yellow-100 text-yellow-700 rounded-2xl flex items-center justify-center text-3xl mb-6">
+                        📊 
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Kanban & Workflow</h3>
+                    <p class="text-slate-600">Quản lý phễu tuyển dụng bằng kéo-thả, theo dõi trạng thái ứng viên thời gian thực.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white border border-slate-200 rounded-3xl p-8">
+                    <div class="w-14 h-14 bg-rose-100 text-rose-700 rounded-2xl flex items-center justify-center text-3xl mb-6">
+                        📧
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">Email Tự Động</h3>
+                    <p class="text-slate-600">AI soạn thư cá nhân hóa, gửi thư mời phỏng vấn, thông báo kết quả tự động.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white border border-slate-200 rounded-3xl p-8">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-700 rounded-2xl flex items-center justify-center text-3xl mb-6">
+                        📈
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3">AI Analytics & DSS</h3>
+                    <p class="text-slate-600">Báo cáo xu hướng kỹ năng, vị trí khó tuyển và gợi ý chiến lược tuyển dụng.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="py-24 bg-orange-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold section-header">Quy trình tuyển dụng khép kín chỉ trong vài phút</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-8 relative">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-white text-[#d73b08] rounded-2xl shadow flex items-center justify-center text-3xl mb-4">1</div>
+                    <h4 class="font-semibold">Tạo JD bằng AI</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-white text-[#d73b08] rounded-2xl shadow flex items-center justify-center text-3xl mb-4">2</div>
+                    <h4 class="font-semibold">Ứng viên nộp CV</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-white text-[#d73b08] rounded-2xl shadow flex items-center justify-center text-3xl mb-4">3</div>
+                    <h4 class="font-semibold">AI chấm điểm & Chatbot</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-white text-[#d73b08] rounded-2xl shadow flex items-center justify-center text-3xl mb-4">4</div>
+                    <h4 class="font-semibold">Phỏng vấn & Feedback</h4>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-white text-[#d73b08] rounded-2xl shadow flex items-center justify-center text-3xl mb-4">5</div>
+                    <h4 class="font-semibold">Báo cáo & Quyết định</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section id="benefits" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5">
+                    <h2 class="text-4xl font-bold leading-tight">Tiết kiệm đến 70% thời gian tuyển dụng</h2>
+                    <ul class="mt-10 space-y-8">
+                        <li class="flex gap-4">
+                            <span class="text-4xl text-[#d73b08]">→</span>
+                            <div>
+                                <strong>HR tập trung vào con người</strong>
+                                <p class="text-slate-600">AI xử lý công việc lặp lại, bạn chỉ cần ra quyết định cuối cùng.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="text-4xl text-[#d73b08]">→</span>
+                            <div>
+                                <strong>Chất lượng ứng viên cao hơn</strong>
+                                <p class="text-slate-600">CV được sàng lọc chính xác, phỏng vấn sơ bộ sâu sắc.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="text-4xl text-[#d73b08]">→</span>
+                            <div>
+                                <strong>Multi-tenant SaaS</strong>
+                                <p class="text-slate-600">Dễ dàng quản lý nhiều công ty và phân quyền chi tiết.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:col-span-7 bg-[#3b1206] text-white rounded-3xl p-10">
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="text-center border-r border-orange-900">
+                            <div class="text-5xl font-bold text-orange-200">85%</div>
+                            <div class="text-sm uppercase tracking-widest mt-2">Giảm thời gian sàng lọc</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-5xl font-bold text-amber-300">4.8x</div>
+                            <div class="text-sm uppercase tracking-widest mt-2">Tăng tốc độ tuyển dụng</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROLES -->
+    <section id="roles" class="py-24 bg-orange-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Dành cho mọi vai trò trong tuyển dụng</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl">
+                    <h3 class="font-bold text-xl mb-6">Tenant Admin / HR</h3>
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Quản lý chiến dịch tuyển dụng</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Theo dõi Kanban</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Xem báo cáo AI</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-3xl">
+                    <h3 class="font-bold text-xl mb-6">Interviewer</h3>
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> AI Brief chi tiết</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Lịch phỏng vấn</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Nhập feedback nhanh</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-3xl">
+                    <h3 class="font-bold text-xl mb-6">Ứng viên</h3>
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Nộp CV dễ dàng</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Nhận điểm số & gợi ý</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check mt-1 text-[#d73b08]"></i> Phỏng vấn thử với AI</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gradient-to-r from-[#a82c06] to-[#d73b08] text-white">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-6">Sẵn sàng nâng tầm quy trình tuyển dụng?</h2>
+            <p class="text-xl mb-10">Hàng trăm doanh nghiệp đang sử dụng JobFusion để tìm kiếm tài năng nhanh hơn và thông minh hơn.</p>
+            <button onclick="document.getElementById('cta-modal').classList.remove('hidden')" 
+                    class="bg-white text-[#a82c06] hover:bg-orange-50 px-10 py-5 rounded-2xl text-xl font-semibold">
+                Đăng ký demo ngay hôm nay
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2b0d04] text-orange-100/70">
+        <div class="max-w-7xl mx-auto px-6 py-16">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-3 text-white mb-6">
+                        <div class="w-9 h-9 bg-[#d73b08] rounded-2xl flex items-center justify-center text-2xl font-bold">J</div>
+                        <span class="text-2xl font-bold">JobFusion</span>
+                    </div>
+                    <p class="text-sm">Nền tảng SaaS tuyển dụng tích hợp AI toàn diện cho doanh nghiệp Việt Nam và khu vực.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Sản phẩm</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Tính năng</a></li>
+                        <li><a href="#" class="hover:text-white">Giá cả</a></li>
+                        <li><a href="#" class="hover:text-white">Tài liệu</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Công ty</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Về chúng tôi</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Liên hệ</h4>
+                    <p class="text-sm">Email: contact@jobfusion.vn</p>
+                    <p class="text-sm mt-2">Hotline: 1900 1234</p>
+                </div>
+            </div>
+            <div class="border-t border-orange-950 mt-16 pt-8 text-xs flex justify-between">
+                <p>© 2026 JobFusion. All rights reserved.</p>
+                <p>Privacy • Terms</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div id="cta-modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-[100]">
+        <div class="bg-white rounded-3xl max-w-md w-full mx-4 overflow-hidden">
+            <div class="p-8">
+                <h3 class="text-2xl font-bold mb-2">Bắt đầu hành trình tuyển dụng thông minh</h3>
+                <p class="text-slate-600">Nhận ngay 14 ngày dùng thử miễn phí không giới hạn tính năng.</p>
+                
+                <form class="mt-8 space-y-6">
+                    <input type="text" placeholder="Họ và tên" class="w-full px-5 py-4 border rounded-2xl focus:outline-none focus:border-[#d73b08]">
+                    <input type="email" placeholder="Email công ty" class="w-full px-5 py-4 border rounded-2xl focus:outline-none focus:border-[#d73b08]">
+                    <input type="tel" placeholder="Số điện thoại" class="w-full px-5 py-4 border rounded-2xl focus:outline-none focus:border-[#d73b08]">
+                    
+                    <button type="button" onclick="alert('Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm. (Demo)')" 
+                            class="w-full bg-[#d73b08] text-white py-4 rounded-2xl font-semibold hover:bg-[#b83206]">
+                        Đăng ký ngay
+                    </button>
+                </form>
+            </div>
+            <div onclick="document.getElementById('cta-modal').classList.add('hidden')" 
+                 class="text-center py-6 border-t cursor-pointer hover:bg-orange-50 text-sm font-medium">
+                Đóng
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script
+        function initTailwind() {
+            console.log('%cJobFusion Landing Page ready!', 'color: #d73b08; font-weight: bold');
+        }
+        window.onload = initTailwind;
+    </script>
+</body>
+</html>

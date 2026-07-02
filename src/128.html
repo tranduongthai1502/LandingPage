@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+    <!--relative căn chỉnh lấy góc trên cùng bên trái-->
+    <div class="bg-gray-200 mb-10">
+        <div class="w-32 h-16 bg-green-400 relative top-4 left-4"></div>
+    </div>
+    <!--absolute căn chỉnh vị trí theo thẻ cha có relative nếu k có thẻ cha sỡ hữu relative thì lấy góc trên cùng bên trái-->
+    <div class="w-64 relative h-32 bg-yellow-200">
+        <div class="w-16 h-20 absolute top-5 left-5 bg-red-500"></div>
+    </div>
+
+    <!--Fixed -  Cố định trên màn hình-->
+    <dic class="fixed bottom-4 left-4 bg-red-500 p-4">Cố định bên dưới</dic>
+    <!--Sticky - Dính vào đầu khi cuộn tới -->
+    <div class="h-[220vh] bg-grey-200 p-4" 200vh="">
+        <div class="sticky top-4 bg-pink-400 p-3 text-white">Sticky</div>
+    </div>
+    <!--inset-[number] áp dụng cùng lúc 4 hướng
+    -inset-[number] áp dụng giá trị âm cùng lúc 4 hướng
+    inset-x-[number] áp dụng cùng lúc trái và phải
+    inset-[number] áp dụng cùng lúc trên và dưới-->
+    <div class="relative bg-yellow-400 size-64">
+        <div class="bg-blue-400 absolute inset-x-2">Inset</div>
+    </div>
+</body>
+</html>

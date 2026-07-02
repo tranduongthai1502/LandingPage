@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+    <h1 class="lg:text-orange-400 text-red-400 bg-rose-100 lg:m-4 mb-3">1 = 0,25rem <br> 1 rem = 16 px</h1>
+    <!--w-<number>-->
+    <div class="w-15 bg-pink-500 mb-3">w-16</div>
+    <!--w-<3xs-7xl>-->
+    <!--<div class="w-3xs bg-red-500 mb-3">w-16</div>*-->
+    <!--w-<%> ,w-1/2, w-1/3-->
+    <div class="w-1/2 bg-orange-500 mb-3">w-16</div>
+    
+    <div class="bg-red-500 w-[60%] mb-3">
+            <div class="w-1/2 bg-orange-500">w-16</div>
+    </div>
+    <!--w-<40%> ,w-[4rem], w-[700px]-->
+    <div class="bg-red-500 w-[70%] ">
+            <div class="w-[27%] bg-orange-500">w-16</div>
+    </div>
+    <!--w-screen - Chiếm 100% chiều rộng viewport-->
+    <span class="bg-purple-500 w-screen inline-block">Lorem, ipsum dolor.</span>
+    <!--w-auto là tự động thu nhỏ đến kích thước của nội dung (không ép xuóng dòng, không có padding)-->
+    <div class="flex gap-4 bg-pink-500 mb-3">
+        <div class="w-auto bg-green-400">w-auto</div>
+        <div class="w-1/2 bg-purple-500">w-1/2</div>
+    </div>
+
+    <div class="w-64 bg-cyan-400 mb-3">Rộng 16rem</div>
+    <!--nó sẽ lấy ch-->
+    <div class="w-auto bg-cyan-400 mb-3">Rộng 16rem</div>
+
+    <!--w-fit lấy độ dài bằng nội dung-->
+    <div class="w-fit bg-yellow-400 ">w-fit (text khít)</div>
+    <!--w-min lấy độ dài bằng nội dung nhưng có thể xuống dòng (lấy nội dung có kích thước dài nhất)-->
+    <div class="w-min bg-red-400 mb-3">w-min jwknfoiq3nfoqfi3nq</div>
+    <!--w-mã lấy độ dài bằng nội dung nhưng không xuống dòng (lấy nội dung có kích thước dài nhất)-->
+    <div class="w-max bg-blue-400 mb-3">w-min jwknfoiq3nfoqfi3nq</div>
+
+    <!--size (height + width)-->
+    <div class="size-40 bg-purple-400 mb-3">size (height + width)</div>
+
+    <!--size-full, size-auto, size-px-->
+
+    <div class="size-50 bg-blue-400 mb-3">
+        <div class="size-full bg-yellow-400">Chiếm toàn bộ diện tích của thẻ cha (w + h)</div>
+    </div>
+
+    <div class="size-px bg-green-400 mb-9">1px*1px</div>
+
+    <div class="size-full bg-pink-400 mb-20">
+        <div class="size-auto inline-block bg-yellow-400">Lấy kích thước bằng với phần tử cha, nếu có inline-block thì sẽ lấy kích thước bằng nội dung</div>
+    </div>
+
+    <!--min-h max-h-->
+    <div class="flex h-50 bg-yellow-400">
+        <div class="min-h-60 w-1/2 bg-red-400 opacity-80"></div>
+        <div class="max-h-40 w-1/2 bg-blue-400 opacity-80"></div>
+    </div>
+
+</body>
+</html>
